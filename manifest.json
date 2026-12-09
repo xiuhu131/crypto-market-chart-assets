@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T23:55:18Z",
+  "generated_at_utc": "2026-12-09T23:57:18Z",
   "assets_only": true,
   "chart_count": 8,
   "charts": [
@@ -10,9 +10,9 @@
       "file": "charts/btc_price_sma.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/btc_price_sma.png",
       "provider": "Kraken Spot REST OHLC",
-      "points": 741,
+      "points": 742,
       "start_date_utc": "2024-11-27",
-      "end_date_utc": "2026-12-07"
+      "end_date_utc": "2026-12-08"
     },
     {
       "id": "eth_price_sma",
@@ -20,9 +20,9 @@
       "file": "charts/eth_price_sma.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/eth_price_sma.png",
       "provider": "Kraken Spot REST OHLC",
-      "points": 741,
+      "points": 742,
       "start_date_utc": "2024-11-27",
-      "end_date_utc": "2026-12-07"
+      "end_date_utc": "2026-12-08"
     },
     {
       "id": "defi_global_tvl",
@@ -30,9 +30,9 @@
       "file": "charts/defi_global_tvl.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/defi_global_tvl.png",
       "provider": "DeFiLlama Free API",
-      "points": 3360,
+      "points": 3361,
       "start_date_utc": "2017-09-27",
-      "end_date_utc": "2026-12-08"
+      "end_date_utc": "2026-12-09"
     },
     {
       "id": "stablecoin_supply",
@@ -40,9 +40,9 @@
       "file": "charts/stablecoin_supply.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/stablecoin_supply.png",
       "provider": "DeFiLlama Free API",
-      "points": 3297,
+      "points": 3298,
       "start_date_utc": "2017-11-29",
-      "end_date_utc": "2026-12-08"
+      "end_date_utc": "2026-12-09"
     },
     {
       "id": "fear_greed",
@@ -50,9 +50,9 @@
       "file": "charts/fear_greed.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/fear_greed.png",
       "provider": "Alternative.me",
-      "points": 61,
+      "points": 62,
       "start_date_utc": "2026-10-09",
-      "end_date_utc": "2026-12-08"
+      "end_date_utc": "2026-12-09"
     },
     {
       "id": "btc_nupl",
@@ -60,9 +60,9 @@
       "file": "charts/btc_nupl.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/btc_nupl.png",
       "provider": "Kote Charts",
-      "points": 81,
+      "points": 82,
       "start_date_utc": "2026-09-18",
-      "end_date_utc": "2026-12-07"
+      "end_date_utc": "2026-12-08"
     },
     {
       "id": "btc_hyperliquid_perp_oi",
@@ -70,9 +70,9 @@
       "file": "charts/btc_hyperliquid_perp_oi.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/btc_hyperliquid_perp_oi.png",
       "provider": "Hyperliquid public Info API",
-      "points": 16,
+      "points": 17,
       "start_date_utc": "2026-11-19T10:26:26Z",
-      "end_date_utc": "2026-12-08T23:55:12Z"
+      "end_date_utc": "2026-12-09T23:57:11Z"
     },
     {
       "id": "eth_hyperliquid_perp_oi",
@@ -80,9 +80,9 @@
       "file": "charts/eth_hyperliquid_perp_oi.png",
       "url": "https://raw.githubusercontent.com/xiuhu131/crypto-market-chart-assets/main/charts/eth_hyperliquid_perp_oi.png",
       "provider": "Hyperliquid public Info API",
-      "points": 16,
+      "points": 17,
       "start_date_utc": "2026-11-19T10:26:26Z",
-      "end_date_utc": "2026-12-08T23:55:12Z"
+      "end_date_utc": "2026-12-09T23:57:11Z"
     }
   ],
   "notes": [
